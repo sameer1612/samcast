@@ -1,0 +1,8 @@
+{
+  "shortcuts": {
+    "option+g": {
+      "action": "activate",
+      "bundleId": "com.github.GitHubClient"
+    }
+  }
+}

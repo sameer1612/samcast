@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:samcast}",
+      "name": "Debug samcast",
+      "target": "samcast",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug samcast"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:samcast}",
+      "name": "Release samcast",
+      "target": "samcast",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release samcast"
+    }
+  ]
+}
