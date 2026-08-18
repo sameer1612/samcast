@@ -8,7 +8,7 @@ let hotKeyManager = HotKeyManager(
 )
 hotKeyManager.register()
 print("")
-print("samcast running")
+print("sam-launcher running")
 print("Configured shortcuts: \(config.shortcuts.count)")
 print("")
 for shortcut in config.shortcuts.keys.sorted() {

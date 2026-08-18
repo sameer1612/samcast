@@ -4,21 +4,21 @@
       "type": "swift",
       "request": "launch",
       "args": [],
-      "cwd": "${workspaceFolder:samcast}",
-      "name": "Debug samcast",
-      "target": "samcast",
+      "cwd": "${workspaceFolder:sam-launcher}",
+      "name": "Debug sam-launcher",
+      "target": "sam-launcher",
       "configuration": "debug",
-      "preLaunchTask": "swift: Build Debug samcast"
+      "preLaunchTask": "swift: Build Debug sam-launcher"
     },
     {
       "type": "swift",
       "request": "launch",
       "args": [],
-      "cwd": "${workspaceFolder:samcast}",
-      "name": "Release samcast",
-      "target": "samcast",
+      "cwd": "${workspaceFolder:sam-launcher}",
+      "name": "Release sam-launcher",
+      "target": "sam-launcher",
       "configuration": "release",
-      "preLaunchTask": "swift: Build Release samcast"
+      "preLaunchTask": "swift: Build Release sam-launcher"
     }
   ]
 }

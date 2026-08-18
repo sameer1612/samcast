@@ -1,6 +1,6 @@
-rm -rf ~/Applications/samcast.app
-mkdir -p ~/Applications/samcast.app/Contents/MacOS
-mkdir -p ~/Applications/samcast.app/Contents/Resources
+rm -rf ~/Applications/sam-launcher.app
+mkdir -p ~/Applications/sam-launcher.app/Contents/MacOS
+mkdir -p ~/Applications/sam-launcher.app/Contents/Resources
 
-cp .build/release/samcast ~/Applications/samcast.app/Contents/MacOS/samcast
-cp ./resources/Info.plist ~/Applications/samcast.app/Contents/Info.plist
+cp .build/release/sam-launcher ~/Applications/sam-launcher.app/Contents/MacOS/sam-launcher
+cp ./resources/Info.plist ~/Applications/sam-launcher.app/Contents/Info.plist

@@ -2,19 +2,19 @@
 import PackageDescription
 
 let package = Package(
-    name: "samcast",
+    name: "sam-launcher",
     platforms: [
         .macOS(.v26)
     ],
     products: [
         .executable(
-            name: "samcast",
-            targets: ["samcast"]
+            name: "sam-launcher",
+            targets: ["sam-launcher"]
         )
     ],
     targets: [
         .executableTarget(
-            name: "samcast"
+            name: "sam-launcher"
         )
     ]
 )

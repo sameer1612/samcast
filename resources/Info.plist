@@ -3,13 +3,13 @@
 <plist version="1.0">
   <dict>
     <key>CFBundleIdentifier</key>
-    <string>com.sameer.samcast</string>
+    <string>com.sameer.sam-launcher</string>
     <key>CFBundleName</key>
-    <string>samcast</string>
+    <string>sam-launcher</string>
     <key>CFBundleDisplayName</key>
-    <string>samcast</string>
+    <string>sam-launcher</string>
     <key>CFBundleExecutable</key>
-    <string>samcast</string>
+    <string>sam-launcher</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleVersion</key>

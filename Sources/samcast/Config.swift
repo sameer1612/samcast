@@ -18,7 +18,7 @@ struct ParsedShortcut {
 func loadConfig() -> Config {
   let home = FileManager.default.homeDirectoryForCurrentUser
   let configURL = home.appendingPathComponent(".config")
-    .appendingPathComponent("samcast")
+    .appendingPathComponent("sam-launcher")
     .appendingPathComponent("config.json")
   do {
     let data = try Data(contentsOf: configURL)
