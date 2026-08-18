@@ -1,6 +1,4 @@
-// swift-tools-version: 6.3
-// The swift-tools-version declares the minimum version of Swift required to build this package.
-
+// swift-tools-version: 6.2
 import PackageDescription
 
 let package = Package(
@@ -8,10 +6,15 @@ let package = Package(
     platforms: [
         .macOS(.v26)
     ],
+    products: [
+        .executable(
+            name: "samcast",
+            targets: ["samcast"]
+        )
+    ],
     targets: [
         .executableTarget(
             name: "samcast"
         )
-    ],
-    swiftLanguageModes: [.v6]
+    ]
 )
