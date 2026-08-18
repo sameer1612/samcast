@@ -1,2 +1,3 @@
 # sam-launcher
-Window management and app launcher hotkeys
+
+App launcher with global hotkeys
