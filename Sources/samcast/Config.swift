@@ -16,9 +16,12 @@ struct ParsedShortcut {
   let modifiers: UInt32
 }
 func loadConfig() -> Config {
-  let url = URL(fileURLWithPath: "config.json")
+  let home = FileManager.default.homeDirectoryForCurrentUser
+  let configURL = home.appendingPathComponent(".config")
+    .appendingPathComponent("samcast")
+    .appendingPathComponent("config.json")
   do {
-    let data = try Data(contentsOf: url)
+    let data = try Data(contentsOf: configURL)
     return try JSONDecoder().decode(Config.self, from: data)
   } catch {
     fatalError("Failed to load config.json: \(error)")
